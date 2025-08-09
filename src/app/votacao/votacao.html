@@ -1,0 +1,10 @@
+<div class="votacao-container">
+  <h1>Sistema de Votação de Personagens</h1>
+  
+  <app-personagem 
+    [nome]="nomePersonagem"
+    [imagem]="imagemPersonagem" 
+    [votos]="totalVotos"
+    (votoEmitido)="receberVoto()">
+  </app-personagem>
+</div>

@@ -1,0 +1,15 @@
+<div class="personagem-card">
+  <h2>{{ nome }}</h2>
+  
+  <div class="imagem-container">
+    <img [src]="imagem" [alt]="nome" class="personagem-imagem">
+  </div>
+  
+  <div class="votos-info">
+    <p>Total de votos: <strong>{{ votos }}</strong></p>
+  </div>
+  
+  <button class="btn-votar" (click)="votar()">
+    🗳️ Votar
+  </button>
+</div>
